@@ -1,0 +1,5 @@
+config.php
+uploads/posts/*
+!uploads/posts/.keep
+uploads/cron.lock
+.DS_Store
